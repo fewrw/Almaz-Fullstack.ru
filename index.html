@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 
@@ -5,167 +6,520 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Фассахов Алмаз — Fullstack-разработчик</title>
+    <title>Фассахов Алмаз — веб-разработка и создание сайтов</title>
 
     <meta name="description"
-        content="Фассахов Алмаз — веб-разработчик. Создание современных сайтов, адаптивная верстка HTML, CSS и JavaScript, разработка интерфейсов по макетам Figma.">
+        content="Фассахов Алмаз — веб-разработчик. Создание современных сайтов, Landing Page, сайтов-визиток и адаптивная верстка по макетам Figma.">
 
     <meta name="keywords"
-        content="разработка сайтов, создание сайтов, веб-разработка, верстка сайтов, адаптивная верстка, frontend-разработчик, fullstack-разработчик, HTML, CSS, JavaScript, Landing Page, сайты-визитки">
+        content="Фассахов Алмаз, создание сайтов, веб-разработка, Landing Page, сайты-визитки, HTML, CSS, JavaScript, адаптивная верстка">
 
     <meta name="author" content="Фассахов Алмаз">
+    <meta name="theme-color" content="#101113">
+
+    <meta property="og:title" content="Фассахов Алмаз — веб-разработка">
+    <meta property="og:description"
+        content="Современные веб-сайты, продуманный дизайн и функциональные интерфейсы.">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
 
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <div class="grain"></div>
+    <!-- BACKGROUND -->
+
     <div class="background"></div>
+    <div class="grain"></div>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <!-- MAIN CONTENT -->
 
     <div class="content">
 
         <!-- HEADER -->
-        <header>
-            <div class="logo">
-                <span class="brand">FASSAKHOV</span>
-                <span class="brand brand-accent">ALMAZ</span>
-            </div>
 
-            <nav>
+        <header class="header">
+
+            <a href="#" class="logo" aria-label="На главную">
+                <span class="brand">FASSAKHOV</span>
+                <span class="brand-accent">ALMAZ</span>
+            </a>
+
+            <nav class="navigation">
                 <a href="#about">ABOUT ME</a>
                 <a href="#services">SERVICES</a>
+                <a href="#advantages">APPROACH</a>
             </nav>
+
+            <a href="https://t.me/DontOnAlweys"
+                class="header-contact"
+                target="_blank"
+                rel="noopener noreferrer">
+                <span>LET'S TALK</span>
+                <span class="contact-arrow">↗</span>
+            </a>
+
         </header>
 
 
         <!-- HERO -->
+
         <main class="hero">
 
-            <h1>
-                Фассахов<br>
-                Алмаз
-            </h1>
+            <div class="hero-content">
 
-            <p>Fullstack-разработчик.</p>
+                <div class="hero-label reveal">
+                    <span class="status-dot"></span>
+                    WEB DEVELOPMENT / 2026
+                </div>
 
-            <div class="line"></div>
+                <h1 class="hero-title reveal reveal-delay-1">
+                    Фассахов
+                    <span>Алмаз<span class="title-dot">.</span></span>
+                </h1>
+
+                <p class="hero-description reveal reveal-delay-2">
+                    Создаю современные веб-сайты,
+                    объединяя технологичность, визуальную эстетику
+                    и удобство использования.
+                </p>
+
+                <div class="hero-actions reveal reveal-delay-3">
+
+                    <a href="#services" class="button-primary">
+                        МОИ УСЛУГИ
+                        <span>↗</span>
+                    </a>
+
+                    <a href="#about" class="button-secondary">
+                        ОБО МНЕ
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- DECORATIVE ELEMENT -->
+
+            <div class="hero-visual reveal reveal-delay-2">
+
+                <div class="visual-orbit orbit-one"></div>
+                <div class="visual-orbit orbit-two"></div>
+                <div class="visual-orbit orbit-three"></div>
+
+                <div class="visual-center">
+                    <span class="visual-symbol">&lt;/&gt;</span>
+                    <span class="visual-caption">CREATIVE<br>DEVELOPMENT</span>
+                </div>
+
+                <span class="visual-coordinate coordinate-one">
+                    55°38' N
+                </span>
+
+                <span class="visual-coordinate coordinate-two">
+                    51°48' E
+                </span>
+
+                <span class="visual-cross cross-one">+</span>
+                <span class="visual-cross cross-two">+</span>
+
+            </div>
+
+
+            <div class="hero-bottom">
+
+                <span>INDEPENDENT WEB DEVELOPER</span>
+
+                <a href="#about">
+                    SCROLL TO EXPLORE
+                    <span class="scroll-arrow">↓</span>
+                </a>
+
+            </div>
 
         </main>
 
 
+        <!-- DIVIDER -->
+
         <div class="section-divider reveal"></div>
 
 
-        <!-- ABOUT ME -->
-        <section id="about">
+        <!-- ABOUT -->
 
-            <p class="about reveal">About Me</p>
+        <section id="about" class="about-section">
 
-            <p class="ya-ustal reveal reveal-delay-1">
-                Разрабатываю современные веб-сайты, объединяя визуальную эстетику, функциональность и удобство
-                использования.
-            </p>
+            <div class="section-heading reveal">
+                <span class="section-index">01 / INTRODUCTION</span>
+                <span class="section-line"></span>
+            </div>
 
-            <p class="ya-ustal reveal reveal-delay-2">
-                Создаю одностраничные сайты, сайты-визитки и адаптивные интерфейсы. Работаю с HTML, CSS, JavaScript и
-                уделяю особое внимание деталям — от первого наброска до готовой веб-страницы.
-            </p>
+            <div class="about-layout">
 
-            <p class="ya-ustal reveal reveal-delay-3">
-                Моя цель — не просто сделать сайт красивым, а превратить идею в удобный и работающий цифровой продукт.
-            </p>
+                <div class="about-title reveal">
+                    <span class="eyebrow">ABOUT ME</span>
+
+                    <h2>
+                        Идеи становятся
+                        <span>цифровой реальностью.</span>
+                    </h2>
+                </div>
+
+
+                <div class="about-description reveal reveal-delay-1">
+
+                    <p class="about-lead">
+                        Разрабатываю современные веб-сайты,
+                        в которых дизайн и функциональность
+                        работают как единое целое.
+                    </p>
+
+                    <p>
+                        Создаю одностраничные сайты, сайты-визитки
+                        и адаптивные интерфейсы. Работаю с HTML,
+                        CSS и JavaScript, превращая дизайн-концепции
+                        в полноценные веб-страницы.
+                    </p>
+
+                    <p>
+                        Для меня важны не только внешний вид,
+                        но и логика взаимодействия, производительность
+                        и внимание к деталям.
+                    </p>
+
+                    <a href="https://t.me/DontOnAlweys"
+                        class="text-link"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        ОБСУДИТЬ ПРОЕКТ
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
 
         </section>
 
+
         <!-- SERVICES -->
-        <p class="about reveal">SERVICES</p>
 
-        <p class="about">SERVICES</p>
+        <section id="services" class="services-section">
 
+            <div class="section-heading reveal">
+                <span class="section-index">02 / WHAT I DO</span>
+                <span class="section-line"></span>
+            </div>
 
-        <div class="services-grid">
+            <div class="services-heading reveal">
 
-            <!-- CARD 01 -->
-            <div class="service-card reveal reveal-delay-1">
-                <div class="service-image">
-                    <img src="assets/images/service-landing.jpg" alt="Разработка Landing Page">
-                    <span class="service-number">01 / SERVICE</span>
+                <div>
+                    <span class="eyebrow">SERVICES</span>
+
+                    <h2>
+                        Что я <span>предлагаю.</span>
+                    </h2>
                 </div>
 
-                <div class="service-content">
-                    <h3>Landing Page</h3>
-                    <p>
-                        Разработка одностраничных сайтов для презентации
-                        продуктов, услуг и привлечения клиентов.
-                    </p>
-                    <div class="service-price">
-                        <span>Стоимость</span>
-                        <strong>15 дошираков</strong>
-                    </div>
-                    <span class="service-arrow">↗</span>
-                </div>
+                <p>
+                    От первой идеи до готового
+                    веб-продукта.
+                </p>
+
             </div>
 
 
-            <!-- CARD 02 -->
-            <div class="service-card reveal reveal-delay-2">
-                <div class="service-image">
-                    <img src="assets/images/service-business.jpg" alt="Создание сайтов-визиток">
-                    <span class="service-number">02 / SERVICE</span>
-                </div>
+            <div class="services-grid">
 
-                <div class="service-content">
-                    <h3>Сайты-визитки</h3>
-                    <p>
-                        Создание современных сайтов для специалистов,
-                        компаний и личных брендов.
-                    </p>
-                    <div class="service-price">
-                        <span>Стоимость</span>
-                        <strong>15 дошираков</strong>
+
+                <!-- SERVICE 01 -->
+
+                <article class="service-card reveal reveal-delay-1">
+
+                    <div class="service-image">
+
+                        <img
+                            src="assets/images/service-landing.jpg"
+                            alt="Дизайн и разработка Landing Page"
+                            loading="lazy">
+
+                        <span class="service-number">01 / SERVICE</span>
+
+                        <span class="image-arrow">↗</span>
+
                     </div>
-                    <span class="service-arrow">↗</span>
-                </div>
+
+                    <div class="service-content">
+
+                        <div class="service-meta">
+                            <span>01</span>
+                            <span>WEB DESIGN / DEVELOPMENT</span>
+                        </div>
+
+                        <h3>Landing Page</h3>
+
+                        <p>
+                            Разработка одностраничных сайтов
+                            для презентации продуктов, услуг
+                            и привлечения клиентов.
+                        </p>
+
+                        <div class="service-footer">
+
+                            <div class="service-price">
+                                <span>СТОИМОСТЬ</span>
+                                <strong>15 дошираков</strong>
+                            </div>
+
+                            <span class="service-arrow">↗</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SERVICE 02 -->
+
+                <article class="service-card reveal reveal-delay-2">
+
+                    <div class="service-image">
+
+                        <img
+                            src="assets/images/service-business.jpg"
+                            alt="Создание персональных сайтов и сайтов-визиток"
+                            loading="lazy">
+
+                        <span class="service-number">02 / SERVICE</span>
+
+                        <span class="image-arrow">↗</span>
+
+                    </div>
+
+                    <div class="service-content">
+
+                        <div class="service-meta">
+                            <span>02</span>
+                            <span>PERSONAL / BUSINESS</span>
+                        </div>
+
+                        <h3>Сайты-визитки</h3>
+
+                        <p>
+                            Создание современных сайтов
+                            для специалистов, компаний
+                            и личных брендов.
+                        </p>
+
+                        <div class="service-footer">
+
+                            <div class="service-price">
+                                <span>СТОИМОСТЬ</span>
+                                <strong>15 дошираков</strong>
+                            </div>
+
+                            <span class="service-arrow">↗</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SERVICE 03 -->
+
+                <article class="service-card reveal reveal-delay-3">
+
+                    <div class="service-image">
+
+                        <img
+                            src="assets/images/service-figma.jpg"
+                            alt="Адаптивная верстка дизайн-макетов Figma"
+                            loading="lazy">
+
+                        <span class="service-number">03 / SERVICE</span>
+
+                        <span class="image-arrow">↗</span>
+
+                    </div>
+
+                    <div class="service-content">
+
+                        <div class="service-meta">
+                            <span>03</span>
+                            <span>FRONTEND DEVELOPMENT</span>
+                        </div>
+
+                        <h3>Верстка по Figma</h3>
+
+                        <p>
+                            Преобразование дизайн-макетов
+                            в адаптивные веб-страницы
+                            с помощью HTML и CSS.
+                        </p>
+
+                        <div class="service-footer">
+
+                            <div class="service-price">
+                                <span>СТОИМОСТЬ</span>
+                                <strong>15 дошираков</strong>
+                            </div>
+
+                            <span class="service-arrow">↗</span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ADVANTAGES -->
+
+        <section id="advantages" class="advantages-section">
+
+            <div class="section-heading reveal">
+                <span class="section-index">03 / MY APPROACH</span>
+                <span class="section-line"></span>
             </div>
 
 
-            <!-- CARD 03 -->
-            <div class="service-card reveal reveal-delay-3">
-                <div class="service-image">
-                    <img src="assets/images/service-figma.jpg" alt="Верстка сайтов по Figma">
-                    <span class="service-number">03 / SERVICE</span>
-                </div>
+            <div class="advantages-heading reveal">
 
-                <div class="service-content">
-                    <h3>Верстка по Figma</h3>
-                    <p>
-                        Преобразование дизайн-макетов в адаптивные
-                        веб-страницы с помощью HTML и CSS.
-                    </p>
-                    <div class="service-price">
-                        <span>Стоимость</span>
-                        <strong>15 дошираков</strong>
-                    </div>
-                    <span class="service-arrow">↗</span>
-                </div>
+                <span class="eyebrow">APPROACH</span>
+
+                <h2>
+                    Внимание к деталям.
+                    <span>Фокус на результате.</span>
+                </h2>
+
             </div>
 
-        </div>
+
+            <div class="advantages-grid">
+
+
+                <div class="advantage reveal reveal-delay-1">
+
+                    <span class="advantage-number">01</span>
+
+                    <div>
+                        <h3>Визуальная эстетика</h3>
+
+                        <p>
+                            Продуманный дизайн, гармоничная
+                            типографика и целостная визуальная
+                            концепция.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="advantage reveal reveal-delay-2">
+
+                    <span class="advantage-number">02</span>
+
+                    <div>
+                        <h3>Адаптивность</h3>
+
+                        <p>
+                            Корректное отображение интерфейса
+                            на компьютерах, планшетах
+                            и мобильных устройствах.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="advantage reveal reveal-delay-3">
+
+                    <span class="advantage-number">03</span>
+
+                    <div>
+                        <h3>Внимание к деталям</h3>
+
+                        <p>
+                            Плавные анимации, понятная
+                            навигация и удобное взаимодействие
+                            с каждым элементом.
+                        </p>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT CTA -->
+
+        <section class="contact-section reveal">
+
+            <div class="contact-content">
+
+                <span class="eyebrow">HAVE AN IDEA?</span>
+
+                <h2>
+                    Давайте создадим
+                    <span>что-то интересное.</span>
+                </h2>
+
+                <p>
+                    Есть идея или проект? Обсудим,
+                    каким может быть его цифровое воплощение.
+                </p>
+
+                <a href="https://t.me/DontOnAlweys"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="button-primary contact-button">
+
+                    СВЯЗАТЬСЯ СО МНОЙ
+                    <span>↗</span>
+
+                </a>
+
+            </div>
+
+            <div class="contact-decoration">
+                <span>F.</span>
+            </div>
 
         </section>
 
 
         <!-- FOOTER -->
-        <footer class="footer reveal">
+
+        <footer class="footer">
 
             <div class="footer-top">
 
                 <div class="footer-brand">
-                    <span>FASSAKHOV</span>
-                    <span class="brand brand-accent">ALMAZ</span>
 
-                    <p>Personal Portfolio / 2026</p>
+                    <a href="#" class="logo">
+                        <span class="brand">FASSAKHOV</span>
+                        <span class="brand-accent">ALMAZ</span>
+                    </a>
+
+                    <p>
+                        Personal Portfolio / 2026
+                    </p>
+
                 </div>
 
 
@@ -173,16 +527,20 @@
 
                     <span class="footer-heading">CONTACT</span>
 
-                    <a href="https://github.com/fewrw" target="_blank" rel="noopener noreferrer">
-                        GitHub
+                    <a href="https://github.com/fewrw"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        GitHub ↗
                     </a>
 
-                    <a href="https://t.me/DontOnAlweys" target="_blank" rel="noopener noreferrer">
-                        Telegram
+                    <a href="https://t.me/DontOnAlweys"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Telegram ↗
                     </a>
 
                     <a href="mailto:almazfasohov2009293@gmail.com">
-                        Email
+                        Email ↗
                     </a>
 
                 </div>
@@ -192,9 +550,11 @@
 
             <div class="footer-bottom">
 
-                <span>© 2026 Fassakhov Almaz</span>
+                <span>© 2026 FASSAKHOV ALMAZ</span>
 
-                <span>Designed &amp; Developed by Almaz</span>
+                <span>DESIGNED & DEVELOPED BY ALMAZ</span>
+
+                <a href="#">BACK TO TOP ↑</a>
 
             </div>
 
@@ -202,28 +562,50 @@
 
     </div>
 
+
+    <!-- JAVASCRIPT -->
+
     <script>
-        const observer = new IntersectionObserver((entries) => {
 
-            entries.forEach((entry) => {
+        const revealElements = document.querySelectorAll('.reveal');
 
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('is-visible');
+        const reduceMotion = window.matchMedia(
+            '(prefers-reduced-motion: reduce)'
+        ).matches;
 
-                    observer.unobserve(entry.target);
-                }
+        if ('IntersectionObserver' in window && !reduceMotion) {
 
+            const observer = new IntersectionObserver((entries, observer) => {
+
+                entries.forEach((entry) => {
+
+                    if (entry.isIntersecting) {
+
+                        entry.target.classList.add('is-visible');
+
+                        observer.unobserve(entry.target);
+
+                    }
+
+                });
+
+            }, {
+                threshold: 0.12
             });
 
-        }, {
-            threshold: 0.15
-        });
+            revealElements.forEach((element) => {
+                observer.observe(element);
+            });
 
-        document.querySelectorAll('.reveal').forEach((element) => {
-            observer.observe(element);
-        });
+        } else {
+
+            revealElements.forEach((element) => {
+                element.classList.add('is-visible');
+            });
+
+        }
+
     </script>
 
 </body>
-
 </html>
